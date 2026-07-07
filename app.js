@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Valores por defecto iniciales (para restaurar si se desea)
     const defaults = {
-        'material-price': '22.00',
+        'material-price': '250.00',
         'material-weight': '1000',
         'print-weight': '85',
         'material-waste': '5',
@@ -66,10 +66,10 @@ document.addEventListener('DOMContentLoaded', () => {
         'printer-power': '150',
         'energy-cost': '0.180',
         'depreciation-toggle': true,
-        'printer-cost': '250',
+        'printer-cost': '5000',
         'printer-lifespan': '4000',
         'labor-time': '15',
-        'labor-cost': '12.00',
+        'labor-cost': '55.00',
         'extra-cost': '0.50',
         'profit-margin': '60'
     };
